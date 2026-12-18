@@ -17,7 +17,6 @@ INSERT INTO home_menu_sections VALUES(7,'Analysis_Pipeline','Data Analysis Pipel
 INSERT INTO home_menu_sections VALUES(8,'Miscelleneous','Miscelleneous','4','...');
 INSERT INTO home_menu_sections VALUES(9,'EMSL','EMSL','7','EMSL Usage Reporting');
 INSERT INTO home_menu_sections VALUES(10,'Configuration','Configuration DB','8','Config db');
-INSERT INTO home_menu_sections VALUES(11,'MTS','MTS','10','Mass and Time Tag System');
 CREATE TABLE home_menu_items (
     "id" INTEGER PRIMARY KEY,
     "section_name" TEXT,
@@ -173,11 +172,6 @@ INSERT INTO home_menu_items VALUES(150,'Sample_Prep','submenu','Spreadsheet','')
 INSERT INTO home_menu_items VALUES(151,'Sample_Prep','upload/main','Upload','experiment and run requests using the spreadsheet loader');
 INSERT INTO home_menu_items VALUES(152,'Capture_Pipeline','capture_daily_check/report','Display','pending capture jobs');
 INSERT INTO home_menu_items VALUES(153,'Capture_Pipeline','capture_log/report','Display','capture log');
-INSERT INTO home_menu_items VALUES(154,'MTS','submenu','Databases','');
-INSERT INTO home_menu_items VALUES(155,'MTS','mts_pt_dbs/report','Display','Peptide databases');
-INSERT INTO home_menu_items VALUES(156,'MTS','mts_mt_dbs/report','Display','AMT Tag databases');
-INSERT INTO home_menu_items VALUES(157,'MTS','submenu','Results','');
-INSERT INTO home_menu_items VALUES(158,'MTS','mts_pm_results/report','Display','peak matching results');
 INSERT INTO home_menu_items VALUES(159,'Miscelleneous','submenu','Notification','');
 INSERT INTO home_menu_items VALUES(160,'Miscelleneous','notification/report','Display','list of user notifications according to research team membership');
 INSERT INTO home_menu_items VALUES(161,'Miscelleneous','notification_event/report','Display','list of notification events');

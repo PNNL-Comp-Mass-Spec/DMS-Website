@@ -668,15 +668,6 @@ INSERT INTO nav_def VALUES(141,'Search','link','experiment/search','Experiments'
 INSERT INTO nav_def VALUES(142,'Search','link','sample_prep_request/search','Sample Prep Req.','');
 INSERT INTO nav_def VALUES(143,'Search','link','campaign/search','Campaigns','');
 INSERT INTO nav_def VALUES(144,'Search','link','custom_factors/search','Factors','');
-INSERT INTO nav_def VALUES(145,'','submenu','MTS','MTS','');
-INSERT INTO nav_def VALUES(146,'MTS','separator','','Databases','');
-INSERT INTO nav_def VALUES(147,'MTS','link','mts_pt_dbs/report','Peptide DBs','Display list of peptide databases');
-INSERT INTO nav_def VALUES(148,'MTS','link','mts_mt_dbs/report','AMT Tag DBs','Display list of AMT tag databases');
-INSERT INTO nav_def VALUES(149,'MTS','separator','','Database Jobs','');
-INSERT INTO nav_def VALUES(150,'MTS','link','mts_pt_db_jobs/report','Peptide DB Jobs','Display list of peptide databases by job');
-INSERT INTO nav_def VALUES(151,'MTS','link','mts_mt_db_jobs/report','AMT Tag DB Jobs','Display list of AMT tag databases by job');
-INSERT INTO nav_def VALUES(152,'MTS','separator','','Results','');
-INSERT INTO nav_def VALUES(153,'MTS','link','mts_pm_results/report','Peak Matching','Display list of peak matching results');
 INSERT INTO nav_def VALUES(154,'','submenu','Help',' Help','');
 INSERT INTO nav_def VALUES(155,'Help','separator','','Help','');
 INSERT INTO nav_def VALUES(156,'Help','link_context','help_basic_link','Help for page type','Show help page for this type of DMS page');
